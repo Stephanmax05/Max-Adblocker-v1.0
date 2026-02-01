@@ -1,0 +1,1 @@
+console.log("Max Adblocker Service Worker is active!");
